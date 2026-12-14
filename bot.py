@@ -26,13 +26,13 @@ ALLOWED_USER_IDS = set(
 
 ADMIN_IDS = set(
     int(x.strip())
-    for x in os.environ.get("ADMIN_IDS", "7533168895").split(",")
+    for x in os.environ.get("ADMIN_IDS", "7533168895,9267195149,8825521559").split(",")
     if x.strip().isdigit()
 )
 
 NUM_BROWSERS = 1
 DELAY_BETWEEN_ACCOUNTS = 10
-MAX_ACCOUNTS_PER_CHECK = 100
+MAX_ACCOUNTS_PER_CHECK = 10000
 BAN_PAUSE_SECONDS = 90
 
 
