@@ -300,7 +300,7 @@ async def run_check(
     start = f"بدأ الفحص ⚡ {total} حساب."
     if skipped:
         start += f" (اتخطّى {skipped} سطر مش مفهوم)"
-    start += "\n⚠️ امسح رسالتك اللي فيها الباسوردات بنفسك دلوقتي (البوت مش بيقدر يمسحها)."
+    start += "\nاستنا الفحص هيبدا اهو 😜"
     await bot.send_message(chat_id, start)
 
     state = {"done": 0, "hits": 0, "bad": 0, "uc": {}, "card": {}}
