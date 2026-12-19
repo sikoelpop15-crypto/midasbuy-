@@ -16,7 +16,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 # الإعدادات
 # ============================
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9147691749:AAGjqMxEyTZ0EgQvhlIJc8bRht4BnwO9JGo")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9147691749:AAG19JQUIwlllhy3pxKfs3MAG452upEzMAg")
 
 # البوت متاح لأي مستخدم بدون قيود
 OPEN_TO_ALL_USERS = True
